@@ -1,0 +1,119 @@
+.bpx-root {
+  font: inherit;
+  color: inherit;
+  box-sizing: border-box;
+}
+
+.bpx-muted {
+  opacity: 0.7;
+}
+
+/* Grid card price line */
+.bpx-badge {
+  margin: 8px 0 4px;
+  font-size: 0.95em;
+  line-height: 1.4;
+}
+.bpx-badge .bpx-price {
+  font-weight: 600;
+}
+.bpx-badge .bpx-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 6px;
+  border-radius: 8px;
+  font-size: 0.75em;
+  border: 1px solid currentColor;
+  opacity: 0.6;
+  vertical-align: middle;
+}
+.bpx-badge.bpx-inline {
+  display: inline-block;
+  margin: 0 0 0 8px;
+  font-size: 0.85em;
+}
+
+/* Detail panel section */
+.bpx-detail {
+  margin: 16px 0;
+  padding: 16px 0;
+  border-top: 1px solid rgba(127, 127, 127, 0.3);
+  border-bottom: 1px solid rgba(127, 127, 127, 0.3);
+}
+.bpx-detail-head {
+  margin-bottom: 10px;
+}
+.bpx-detail-title {
+  font-size: 1.25em;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+.bpx-subtitle {
+  font-weight: 600;
+  margin: 14px 0 4px;
+}
+.bpx-scope-note {
+  margin-bottom: 6px;
+  font-size: 0.9em;
+}
+.bpx-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 10px;
+}
+.bpx-tab {
+  font: inherit;
+  font-size: 0.85em;
+  color: inherit;
+  background: transparent;
+  border: 1px solid rgba(127, 127, 127, 0.5);
+  border-radius: 14px;
+  padding: 3px 12px;
+  cursor: pointer;
+}
+.bpx-tab-active {
+  border-color: #006ce0;
+  background: rgba(0, 108, 224, 0.12);
+  color: #006ce0;
+  font-weight: 600;
+}
+.bpx-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+}
+.bpx-table th,
+.bpx-table td {
+  padding: 5px 6px;
+  border-bottom: 1px solid rgba(127, 127, 127, 0.2);
+  text-align: left;
+  white-space: nowrap;
+}
+.bpx-table th {
+  font-weight: 600;
+  opacity: 0.8;
+}
+.bpx-table .bpx-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.bpx-table td:first-child {
+  white-space: normal;
+}
+.bpx-other {
+  margin-top: 12px;
+  font-size: 0.9em;
+}
+.bpx-other summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.bpx-footer {
+  margin-top: 12px;
+  font-size: 0.8em;
+}
+.bpx-footer a {
+  color: inherit;
+  text-decoration: underline;
+}

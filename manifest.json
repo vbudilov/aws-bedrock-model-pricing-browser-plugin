@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Bedrock Model Catalog Pricing",
+  "version": "1.0.0",
+  "description": "Shows on-demand prices from the public AWS Price List API in the Amazon Bedrock console model catalog.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://pricing.us-east-1.amazonaws.com/*"],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://console.aws.amazon.com/*",
+        "https://*.console.aws.amazon.com/*"
+      ],
+      "js": ["lib/pricing.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
